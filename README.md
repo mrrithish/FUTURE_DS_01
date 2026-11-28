@@ -66,3 +66,7 @@ This project demonstrates practical data analytics skills including data cleanin
 
 **Internship:** Future Interns – Data Analytics  
 **Task:** Task 1 – Business Sales Performance Analytics
+
+## Dashboard Preview
+
+![Business Sales Performance Dashboard](Business_Sales_Performance_Dashboard.png)
