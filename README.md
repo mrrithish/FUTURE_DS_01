@@ -69,4 +69,4 @@ This project demonstrates practical data analytics skills including data cleanin
 
 ## Dashboard Preview
 
-![Business Sales Performance Dashboard](Business_Sales_Performance_Dashboard.png)
+![Business Sales Performance Dashboard](Business Sales Performance Dashboard.png)
